@@ -5,7 +5,7 @@ import { pageMetadata } from "../../lib/metadata";
 export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy",
   description:
-    "How Penkra handles information across the website, your account, and the desktop app.",
+    "How Penkra handles information across the website, your account, the desktop app, and the iPhone app.",
   path: "/privacy",
 });
 
@@ -13,15 +13,15 @@ export default function PrivacyPage() {
   return (
     <ProductLegalPage
       title="Privacy Policy"
-      description="How Penkra handles information across the website, your account, and the desktop app."
-      effectiveDate="Effective July 29, 2026"
+      description="How Penkra handles information across the website, your account, the desktop app, and the iPhone app."
+      effectiveDate="Effective December 9, 2026"
       sections={[
         {
           title: "Overview",
           body: [
             "Penkra is an open-source desktop workspace for agentic work. Most workspace data—such as folders, threads, messages, settings, and App state—is stored on your device in Penkra’s local application data.",
             "Penkra does not sell personal information. Apps cannot browse your conversations, folders, threads, settings, or other Apps. They receive only the arguments an agent explicitly passes and the permissions you approve.",
-            "This Policy also covers penkra.com, Penkra accounts, support communications, update services, and any optional telemetry described below.",
+            "This Policy also covers penkra.com, Penkra accounts, the Penkra iPhone app, support communications, update services, and any optional telemetry described below.",
           ],
         },
         {
@@ -46,6 +46,21 @@ export default function PrivacyPage() {
             "When you ask an agent to work, the prompt, attachments, selected context, tool results, and related metadata may be sent to the AI provider you selected. That provider processes the data under its own terms and privacy policy.",
             "Apps or tools may connect to third-party services only as needed for the action you request and the permissions you approve. Update checks, authentication, support, source hosting, and release downloads may also contact Penkra or third-party infrastructure.",
             "We may disclose information to service providers that operate authentication, email, hosting, analytics, security, and software distribution; to comply with law; or to protect users, Penkra, and the public.",
+          ],
+        },
+        {
+          title: "The Penkra iPhone app",
+          body: [
+            "The iPhone app is a remote for the Penkra desktop app on your own Mac. It shows the threads on your Mac and lets you send messages to them. Your threads, messages, photos, and voice recordings are not stored by Penkra: they travel between your iPhone and your Mac, encrypted end to end, and Penkra’s relay forwards the encrypted data without being able to read it. A copy of recent threads is kept on your iPhone so they can be shown when your Mac is away.",
+            "To sign in, the app uses your Penkra account, or Sign in with Apple. If you use Sign in with Apple, Apple tells us your name and email address (or the private relay address you choose) so we can create your account. The app stores your account session in the iPhone Keychain.",
+            "To connect your iPhone to your Mac and send notifications, Penkra keeps a record of your devices: a device identity, a push notification token, which Macs are paired with your account, and when each last connected. Notifications are sent through Apple’s Push Notification service; their contents are sealed so that only your iPhone can read them.",
+            "The app asks for the microphone only when you record a voice message and the camera only when you take a photo to attach. Both are sent to your Mac, not to Penkra. The app does not track you across other apps and websites, and contains no advertising or third-party analytics.",
+          ],
+        },
+        {
+          title: "Deleting your account",
+          body: [
+            "You can ask us to delete your Penkra account in the iPhone app (Settings, then Delete account) or by emailing privacy@penkra.com. We confirm by email, and we delete the account and its cloud data, including sign-in sessions, your device registry, push tokens, and relay pairings, within 30 days. Threads and files stored on your Mac stay on your Mac. See penkra.com/delete-account.",
           ],
         },
         {
